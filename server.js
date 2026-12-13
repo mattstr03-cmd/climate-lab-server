@@ -4,7 +4,7 @@ import crypto from "crypto";
 
 const app = express();
 
-const API_KEY = "cc159b30cb24ba25536984c14746e817";
+const API_KEY = process.env.WEATHER_API_KEY;
 const STATION_ID = "ISYDNE4503";
 const PORT = process.env.PORT || 8080;
 
